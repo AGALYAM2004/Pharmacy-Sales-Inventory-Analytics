@@ -129,7 +129,9 @@ Business Storytelling
 
 Dashboard Preview:
 
-(Add your dashboard screenshot here.)
+<p align="center">
+<img src="Dashboard\Pharmacy Dashboard.png" width="100%">
+</p>
 
 
 Future Enhancements:
